@@ -10,6 +10,8 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+## [0.1.4] - 2026-12-08
+
 ### Changed
 
 - Trademark notice for eufy and Anker completed (README, docs); no logo, the Anker terms of service name the logos
@@ -72,7 +74,8 @@ the notes of the version's GitHub Release.
 - "Test the connection" button with each robot's state and battery.
 - Feature names, suction levels and error messages in French or English.
 
-[Unreleased]: https://github.com/LM1LC3N7/gladys-eufy-clean/compare/v0.1.3...HEAD
+[Unreleased]: https://github.com/LM1LC3N7/gladys-eufy-clean/compare/v0.1.4...HEAD
+[0.1.4]: https://github.com/LM1LC3N7/gladys-eufy-clean/compare/v0.1.3...v0.1.4
 [0.1.3]: https://github.com/LM1LC3N7/gladys-eufy-clean/compare/v0.1.2...v0.1.3
 [0.1.2]: https://github.com/LM1LC3N7/gladys-eufy-clean/compare/v0.1.1...v0.1.2
 [0.1.1]: https://github.com/LM1LC3N7/gladys-eufy-clean/releases/tag/v0.1.1
