@@ -103,5 +103,4 @@ the multi-arch image to GHCR and publishes the GitHub Release. The
 
 ## License
 
-Apache-2.0. eufy, Anker, RoboVac and BoostIQ are trademarks of their owner;
-this project is not affiliated with Anker or eufy.
+Apache-2.0. eufy, Anker and their logos are trademarks of Anker Companies; RoboVac and BoostIQ are trademarks of their respective owner. This integration is unofficial and is not affiliated with, endorsed or sponsored by Anker Companies.

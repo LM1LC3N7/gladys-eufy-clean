@@ -167,5 +167,4 @@ renvoyé au navigateur). L'intégration les envoie, chiffrés comme le fait
 l'application, au cloud eufy de la région du compte pour ouvrir une session,
 et garde la session dans son dossier `/data`. Elle ne s'abonne pas aux
 notifications des caméras et n'ouvre aucune connexion aux caméras ni aux
-HomeBase. eufy, Anker, RoboVac et BoostIQ sont des marques de leur
-propriétaire ; cette intégration est sans lien avec Anker ni eufy.
+HomeBase. eufy, Anker et leurs logos sont des marques d'Anker Companies ; RoboVac et BoostIQ sont des marques de leur titulaire. Cette intégration est non officielle, sans lien avec Anker Companies ni approuvée par Anker Companies.

@@ -153,6 +153,4 @@ The e-mail and password are stored by Gladys as a secret (never sent back to
 the browser). The integration sends them, encrypted like the app does, to the
 eufy cloud of the account's region to open a session, and keeps the session in
 its `/data` folder. It does not register for camera notifications and opens no
-connection to cameras or HomeBases. eufy, Anker, RoboVac and BoostIQ are
-trademarks of their owner; this integration is not affiliated with Anker or
-eufy.
+connection to cameras or HomeBases. eufy, Anker and their logos are trademarks of Anker Companies; RoboVac and BoostIQ are trademarks of their respective owner. This integration is unofficial and is not affiliated with, endorsed or sponsored by Anker Companies.

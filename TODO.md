@@ -157,6 +157,7 @@ up to date at the end of every milestone.
   during the job cancels "finished" unless the robot resumes; a new non-zero
   code fires "robot error" (a warning such as "dust bin full" while cleaning
   too). Mid-job recharges are not told apart (see "To check").
+- 2026-12-08 — Logo: forbidden; https://www.eufy.com/policies/terms-of-service 12.1: the Marks (Anker, eufy and the related logos) belong to Anker Companies and the agreement grants no licence to reproduce or use the Marks or logos. Trademark notice completed. Holder read there: Anker Companies (footer of eufy.com: © Fantasia Trading LLC). No THIRD_PARTY_NOTICES.md in this repo.
 
 ## Next patch
 

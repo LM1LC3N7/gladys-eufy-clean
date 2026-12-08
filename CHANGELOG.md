@@ -10,6 +10,10 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+### Changed
+
+- Trademark notice for eufy and Anker completed (README, docs); no logo, the Anker terms of service name the logos
+
 ## [0.1.3] - 2026-12-03
 
 ### Security
